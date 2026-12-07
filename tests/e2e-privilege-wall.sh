@@ -174,7 +174,7 @@ test_a_full_queue_refuses_instead_of_filling_the_disk() {
 test_a_half_written_request_is_never_read() {
   dc exec -T worker sh -c 'printf "{\"token\":\"half\"" > /queue/halfwritten.tmp'
   sleep 2
-  queue_files | grep -q 'halfwritten.tmp' \
+  queue_files | grep 'halfwritten.tmp' >/dev/null \
     || { echo "  the worker consumed a .tmp file" >&2; return 1; }
   dc exec -T worker sh -c 'rm -f /queue/halfwritten.tmp'
   echo "  a .tmp file sat untouched; only the rename into .req publishes a request"
