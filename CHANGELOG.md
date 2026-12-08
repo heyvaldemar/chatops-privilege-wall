@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- **`python:3.13-alpine` was rebuilt upstream**; the pin moved from `sha256:1e1f6334529d…` to `sha256:758d04216452…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+- **`traefik:3.7` was rebuilt upstream**; the pin moved from `sha256:8301d6f60957…` to `sha256:8771d62653c0…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+
 ### Fixed
 
 - **ShellCheck 0.12.0 no longer fails this repository's CI.** A test script had `grep -q` at the end of a pipe under `pipefail`: `grep -q` quits at the first match, the producer can then die of SIGPIPE, and the pipeline's exit code becomes a race (ShellCheck SC2337). It now reads the whole stream. The lint job runs ShellCheck 0.12.0 pinned by digest instead of `:stable`, so a new ShellCheck arrives as a refresh on a branch and not as a red main.
