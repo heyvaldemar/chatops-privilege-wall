@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.3.21] - 2026-12-18
+
 ### Security
 
 - **`traefik:3.7` was rebuilt upstream**; the pin moved from `sha256:12da7194e45b…` to `sha256:6f1ea4f51093…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -321,7 +325,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   is a comment.
 
 
-[Unreleased]: https://github.com/heyvaldemar/chatops-privilege-wall/compare/v1.3.20...HEAD
+[Unreleased]: https://github.com/heyvaldemar/chatops-privilege-wall/compare/v1.3.21...HEAD
+[1.3.21]: https://github.com/heyvaldemar/chatops-privilege-wall/compare/v1.3.20...v1.3.21
 [1.3.20]: https://github.com/heyvaldemar/chatops-privilege-wall/compare/v1.3.19...v1.3.20
 [1.3.19]: https://github.com/heyvaldemar/chatops-privilege-wall/compare/v1.3.18...v1.3.19
 [1.3.18]: https://github.com/heyvaldemar/chatops-privilege-wall/compare/v1.3.17...v1.3.18
